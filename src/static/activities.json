@@ -16590,5 +16590,37 @@
 "elevation_gain": 0.0,
 "source": "",
 "streak": 6
+},
+{
+"run_id": 1796997221000,
+"name": "\u57fa\u7840\u8bad\u7ec3",
+"distance": 47108.65,
+"moving_time": "1:30:02.802000",
+"type": "Ride",
+"start_date": "2026-12-11 13:53:41",
+"start_date_local": "2026-12-11 21:53:41",
+"location_country": "",
+"summary_polyline": null,
+"average_heartrate": 126.0,
+"average_speed": 8.719,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 7
+},
+{
+"run_id": 1797057978000,
+"name": "\u57fa\u7840\u8bad\u7ec3",
+"distance": 63643.58,
+"moving_time": "2:00:01.936000",
+"type": "Ride",
+"start_date": "2026-12-12 06:46:18",
+"start_date_local": "2026-12-12 14:46:18",
+"location_country": "",
+"summary_polyline": null,
+"average_heartrate": 122.0,
+"average_speed": 8.837,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 8
 }
 ]
