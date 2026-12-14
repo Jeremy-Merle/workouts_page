@@ -16622,5 +16622,53 @@
 "elevation_gain": 0.0,
 "source": "",
 "streak": 8
+},
+{
+"run_id": 1797160258000,
+"name": "Evening \u865a\u62df\u8dd1\u6b65",
+"distance": 3009.04,
+"moving_time": "0:16:30.160000",
+"type": "Run",
+"start_date": "2026-12-13 11:10:58",
+"start_date_local": "2026-12-13 19:10:58",
+"location_country": "",
+"summary_polyline": null,
+"average_heartrate": 152.0,
+"average_speed": 3.039,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 9
+},
+{
+"run_id": 1797161275000,
+"name": "Evening \u5065\u8d70",
+"distance": 1653.32,
+"moving_time": "0:23:31.714000",
+"type": "Hike",
+"start_date": "2026-12-13 11:27:55",
+"start_date_local": "2026-12-13 19:27:55",
+"location_country": "",
+"summary_polyline": null,
+"average_heartrate": 128.0,
+"average_speed": 1.171,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 9
+},
+{
+"run_id": 1797205864000,
+"name": "\u6062\u590d",
+"distance": 32200.79,
+"moving_time": "1:00:02.163000",
+"type": "Ride",
+"start_date": "2026-12-13 23:51:04",
+"start_date_local": "2026-12-14 07:51:04",
+"location_country": "",
+"summary_polyline": null,
+"average_heartrate": 127.0,
+"average_speed": 8.939,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 10
 }
 ]
