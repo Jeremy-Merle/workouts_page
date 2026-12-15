@@ -16670,5 +16670,21 @@
 "elevation_gain": 0.0,
 "source": "",
 "streak": 10
+},
+{
+"run_id": 1797292191000,
+"name": "\u6062\u590d",
+"distance": 32242.13,
+"moving_time": "1:00:02.137000",
+"type": "Ride",
+"start_date": "2026-12-14 23:49:51",
+"start_date_local": "2026-12-15 07:49:51",
+"location_country": "",
+"summary_polyline": null,
+"average_heartrate": 128.0,
+"average_speed": 8.951,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 11
 }
 ]
